@@ -11,3 +11,6 @@
 [submodule "pslongSim"]
 	path = pslongSim
 	url = https://github.com/jkylearmstrong/pslongSim
+[submodule "tidyRANN"]
+	path = tidyRANN
+	url = https://github.com/jkylearmstrong/tidyRANN
