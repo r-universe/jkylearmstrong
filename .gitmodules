@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/jkylearmstrong/jkylearmstrong.r-universe.dev
 	branch = HEAD
+[submodule "MLPScore"]
+	path = MLPScore
+	url = https://github.com/jkylearmstrong/ML-PScore
 [submodule "TempleCBE"]
 	path = TempleCBE
 	url = https://github.com/jkylearmstrong/TempleCBE
